@@ -1,0 +1,12 @@
+.ari {
+  width: 100%;
+  height: 400px;
+  background-image: url('/public/img/s1.jpg');
+  background-size: cover; 
+  background-position: center; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white; 
+  font-family: 'Times New Roman', Times, serif;
+}

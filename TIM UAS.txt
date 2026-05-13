@@ -1,0 +1,6 @@
+Kelompok UAS 
+
+- Aril Haro		 (2303311451) Pemrogram layout, about us, app.js
+- Leonardo Surbakti	 (2303310451) Pemrogram berita item, home, home item
+- Joshua Simarmata 	 (2303311020) Pemrogram eb, ks, pk
+- Muhammad Rafli	 (2303311475) Pemrogram profil, tik, berita
